@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Kupang Kartini</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+    }
+
+    .navbar {
+      background: #545353;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .navbar h1 {
+      margin: 0;
+      color: #fff;
+    }
+
+    .navbar a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .navbar a.active {
+      text-decoration: underline;
+    }
+
+    /* ==== Menu ==== */
+    #menu {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .menu-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .menu-item {
+      background: #fff;
+      border-radius: 8px;
+      padding: 10px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+      transition: 0.3s;
+    }
+
+    .menu-item img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .menu-item:hover {
+      transform: scale(1.05);
+      cursor: pointer;
+    }
+
+    .menu-item h3 {
+      margin: 8px 0 4px;
+    }
+
+    footer {
+      padding: 15px;
+      text-align: center;
+      background: #333;
+      color: #fff;
+      margin-top: 40px;
+    }
+
+    /* Responsif HP */
+    @media (max-width: 480px) {
+      .menu-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <header class="navbar">
+    <h1>Bakso & Lontong Kupang Kartini</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="maps.html">Lokasi</a>
+      <a href="contact.html">Kontak</a>
+    </nav>
+  </header>
+
+  <section id="menu">
+    <h2>Menu</h2>
+
+    <div class="menu-container">
+
+      <div class="menu-item">
+        <img src="lontongkupang.jpeg" alt="Kupang Lontong">
+        <h3>Kupang Lontong</h3>
+      </div>
+
+      <div class="menu-item">
+        <img src="satekerang.jpeg" alt="Sate Kerang">
+        <h3>Sate Kerang</h3>
+      </div>
+
+      <div class="menu-item">
+        <img src="bakso.jpeg" alt="Bakso">
+        <h3>Bakso</h3>
+      </div>
+
+      <div class="menu-item">
+        <img src="esteh.jpeg" alt="Es Teh">
+        <h3>Es Teh</h3>
+      </div>
+
+      <div class="menu-item">
+        <img src="esjeruk.jpeg" alt="Es Jeruk">
+        <h3>Es Jeruk</h3>
+      </div>
+
+      <div class="menu-item">
+        <img src="lontong.jpeg" alt="Lontong">
+        <h3>Lontong</h3>
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2025 Kupang Kartini</p>
+  </footer>
+
+</body>
+</html>

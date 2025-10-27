@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kupang Kartini</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* ==== Background Poster (BISA DIGANTI GAMBAR) ==== */
+    .poster {
+      background: url('kupang.jpeg') no-repeat center center / cover;
+      padding: 100px 20px;
+      text-align: center;
+      color: #fff;
+    }
+
+    .poster-content {
+      background: rgba(0,0,0,0.5);
+      display: inline-block;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 450px;
+    }
+
+    .navbar {
+      background: #4d4b4b;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .navbar a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .navbar a.active {
+      text-decoration: underline;
+    }
+
+    /* Gambar makanan (foto kupang) */
+    .food-img {
+      width: 300px;
+      border-radius: 10px;
+      margin: 15px 0;
+    }
+
+    .btn {
+      background: #5b5959;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 6px;
+      text-decoration: none;
+      margin: 5px;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background: #525150;
+    }
+
+    .promo {
+      font-size: 17px;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      padding: 15px;
+      text-align: center;
+      background: #333;
+      color: #fff;
+      margin-top: 20px;
+    }
+  </style>
+
+</head>
+<body>
+
+  <header class="navbar">
+    <h1>Bakso & Lontong Kupang Kartini</h1>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="maps.html">Lokasi</a>
+      <a href="contact.html">Kontak</a>
+    </nav>
+  </header>
+
+  <section class="poster">
+    <div class="poster-content">
+      <h2>Segar! Lezat!Kupang, Mantap!</h2>
+
+      <p class="promo">
+        Cita rasa seafood kupang yang gurih dan segar langsung dari laut!
+        Dipadukan dengan bumbu rahasia yang bikin nagih. Rasakan sensasinya
+        dalam setiap suapan, cocok dinikmati kapan saja!
+      </p>
+
+      <!-- TEMPAT GAMBAR FOTO KUPANG -->
+      <img class="food-img" src="kupang2.jpeg" alt="Foto Kupang">
+
+      <div class="menu-buttons">
+        <a href="menu.html" class="btn">Lihat Menu</a>
+        <a href="maps.html" class="btn">Lihat Lokasi</a>
+        <a href="contact.html" class="btn">Hubungi Kami</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Kupang Kartini</p>
+  </footer>
+
+</body>
+</html>

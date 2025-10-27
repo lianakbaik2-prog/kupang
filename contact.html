@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak | Kupang Kartini</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('kupang.jpeg') center/cover no-repeat fixed;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .navbar {
+      background: rgba(0,0,0,0.6);
+      padding: 15px;
+      text-align: center;
+      backdrop-filter: blur(5px);
+    }
+
+    .navbar h1 {
+      margin: 0;
+      color: #fff;
+    }
+
+    .navbar a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .navbar a.active {
+      text-decoration: underline;
+    }
+
+    #kontak {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(0,0,0,0.5);
+      margin: 50px auto;
+      width: 90%;
+      max-width: 500px;
+      border-radius: 10px;
+      flex: 1;
+    }
+
+    .dropdown {
+      margin-top: 20px;
+      cursor: pointer;
+      font-size: 20px;
+      user-select: none;
+      font-weight: bold;
+    }
+
+    .dropdown span {
+      margin-left: 8px;
+    }
+
+    .dropdown-content {
+      display: none;
+      margin-top: 15px;
+      background: rgba(255,255,255,0.1);
+      padding: 15px;
+      border-radius: 8px;
+      line-height: 25px;
+    }
+
+    footer {
+      padding: 15px;
+      text-align: center;
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      backdrop-filter: blur(5px);
+      width: 100%;
+      margin-top: auto;
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <header class="navbar">
+    <h1>Bakso & Lontong Kupang Kartini</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="maps.html">Lokasi</a>
+      <a href="contact.html" class="active">Kontak</a>
+    </nav>
+  </header>
+
+  <section id="kontak">
+    <h2>Hubungi Kami</h2>
+    <p>📞 : 0895393046959</p>
+
+    <div class="dropdown" onclick="toggleDropdown()">
+      Open <span id="arrow">⬇</span>
+    </div>
+
+    <div class="dropdown-content" id="jadwal">
+      Friday : 10.00 am–9.00 pm <br>
+      Saturday : 10.00 am–9.00 pm <br>
+      Sunday : Closed <br>
+      Monday : 10.00 am–9.00 pm <br>
+      Tuesday : 10.00 am–9.00 pm <br>
+      Wednesday : 10.00 am–9.00 pm <br>
+      Thursday : 10.00 am–9.00 pm
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Kupang Kartini</p>
+  </footer>
+
+  <script>
+    function toggleDropdown() {
+      let jadwal = document.getElementById("jadwal");
+      let arrow = document.getElementById("arrow");
+
+      if (jadwal.style.display === "block") {
+        jadwal.style.display = "none";
+        arrow.textContent = "⬇";
+      } else {
+        jadwal.style.display = "block";
+        arrow.textContent = "⬆";
+      }
+    }
+  </script>
+
+</body>
+</html>
